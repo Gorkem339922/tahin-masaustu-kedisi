@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Masaüstünde yaşayan, zeytinle oynayan küçük kedi: Tahin. Windows uygulaması ve Tahin 3D projesi.">
+<meta name="theme-color" content="#151419"><title>Tahin • Masaüstü Kedisi</title>
+<link rel="icon" href="tahin.png"><link rel="stylesheet" href="style.css?v=2">
+<script defer src="app.js?v=2"></script>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="wrap top"><a class="brand" href="./"><span aria-hidden="true">✦</span> tahin<span class="period">.</span></a><nav aria-label="Ana menü"><a href="#indir">Windows</a><a href="#oyun">Tahin 3D</a></nav></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="title">
+<div class="intro">
+<p class="kicker"><span aria-hidden="true">✦</span> MASAÜSTÜ KEDİSİ</p>
+<h1 id="title">Masaüstün artık <em>yalnız değil.</em></h1>
+<p class="lead">Tahin ekranında kendi keyfine göre dolaşır, canı çekince uyur, zeytin görünce de oyun başlar.</p>
+<div id="indir" class="download">
+<span class="download-button" id="download-button" aria-disabled="true">Tahin’i ücretsiz indir</span>
+<p class="meta">Windows x64 · v8.0</p>
+<p class="muted" id="download-note">İndirme bağlantısı henüz eklenmedi.</p>
+</div>
+</div>
+<div class="showcase">
+<div class="demo-bar"><span><i></i><i></i><i></i></span><span>TAHİN’İN KÖŞESİ</span><span aria-hidden="true">✦</span></div>
+<div class="play-score" aria-label="Oyun durumu"><span>Süre <strong id="time-left">15 sn</strong></span><span>Skor <strong id="score">0</strong></span><span>Rekor <strong id="best">0</strong></span></div>
+<div class="stage" id="stage">
+<div class="moon" aria-hidden="true"></div><span class="star s1" aria-hidden="true">✦</span><span class="star s2" aria-hidden="true">·</span><span class="star s3" aria-hidden="true">✧</span>
+<div class="ledge"></div><img id="cat" class="cat" src="sprites/idle.png" alt="Tahin’in piksel çizimi" width="192" height="160">
+<span class="cat-heart" aria-hidden="true">♥</span>
+<div class="olive" aria-hidden="true"></div>
+<button class="olive-target" id="olive-target" type="button" aria-label="Zeytini yakala" hidden><span aria-hidden="true"></span></button>
+</div>
+<div class="demo-foot"><div><strong>Zeytin Avı</strong><p id="demo-note" role="status">15 saniyede kaç zeytin yakalarsın?</p></div>
+<div class="play-actions"><button id="roll" class="primary-play" type="button">Oyuna başla</button><button id="pet" type="button">Tahin’i sev</button></div></div>
+<noscript><p class="noscript">Zeytin Avı için JavaScript gerekli.</p></noscript>
+</div>
+</section>
+
+<section class="habits" aria-labelledby="habits"><h2 id="habits">Tahin’in masaüstündeki hayatı</h2>
+<div class="habit-grid">
+<article><span aria-hidden="true">✦</span><h3>Kendi halinde</h3><p>Ekranda dolaşır, dinlenir ve arada kestirir.</p></article>
+<article><span aria-hidden="true">♡</span><h3>Biraz ilgi</h3><p>Tahin’i sev, mama ver ya da bırak kendi keyfine baksın.</p></article>
+<article><span aria-hidden="true">◈</span><h3>En iyi oyuncak: zeytin</h3><p>Tahin için bir zeytin, yuvarlanıp kovalanacak bir oyuncak.</p></article>
+</div></section>
+
+<section class="game" id="oyun" aria-labelledby="game-title">
+<div class="game-icon" aria-hidden="true"><svg viewBox="0 0 110 110" fill="none" width="110" height="110"><path d="M12 72l43-39 43 39v26H12z" fill="#382b45"/><path d="M20 75l35-32 35 32v22H20z" stroke="#f6af75" stroke-width="2"/><path d="M46 98V76h18v22M19 77h72M79 48v13M8 98h94" stroke="#cda8de" stroke-width="2"/><circle cx="82" cy="26" r="12" fill="#f6af75"/><path d="M29 27h10m-5-5v10" stroke="#cda8de" stroke-width="2"/></svg></div>
+<div><p class="kicker">OYUN PROJESİ</p><h2 id="game-title">Tahin 3D</h2><p>Bu kez Tahin sensin. Mahallede dolaş, komşularla tanış, küçük görevler yap ve günü evde bitir.</p><span class="pill">Planlanıyor · Henüz oynanabilir değil</span></div>
+</section>
+</main>
+<footer class="wrap footer"><span>tahin<span class="period">.</span></span><span>Masaüstünde küçük bir pati izi.</span></footer>
+</body></html>
