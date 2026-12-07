@@ -1,5 +1,5 @@
 "use strict";
-const release = null; // Replace only with a verified HTTPS download URL.
+const release = "https://github.com/Gorkem339922/tahin-masaustu-kedisi/releases/download/v8.0/Tahin_Setup.exe";
 if (release) {
   const url = new URL(release);
   if (url.protocol === "https:") {
